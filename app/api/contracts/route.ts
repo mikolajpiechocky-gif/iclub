@@ -1,6 +1,6 @@
 // POST /api/contracts — generuje umowę pod zleceniem (wewnętrzne, tylko owner). Status draft.
 // Body: { jobId, godzinaDostawy?, terminZadatku?, amountTotal?, amountDeposit?, blik?, orderNo? }
-// Domyślnie: godzina montażu z pakietu, zadatek 24h, BLIK 571 029 526, kwoty z rezerwacji.
+// Domyślnie: godzina montażu z pakietu, zadatek 24h, BLIK (jeśli ustawiony w lib/domain/esign.ts), kwoty z rezerwacji.
 import { NextRequest, NextResponse } from "next/server";
 import { getCurrentProfile } from "@/lib/data/profiles";
 import { createEsignContract } from "@/lib/data/esign";

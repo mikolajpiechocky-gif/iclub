@@ -123,7 +123,7 @@ export function LeadContractPanel({ inquiryId, jobId, defaultTotal, defaultDepos
         </div>
       )}
 
-      <p className="mb-2 text-[12px] text-ink-2">Wartość i zadatek trafią do umowy. Klient dostanie link, obejrzy umowę i podpisze jednorazowym kodem. Po podpisaniu dostanie dane do wpłaty (BLIK + zadatek 24 h).</p>
+      <p className="mb-2 text-[12px] text-ink-2">Wartość i zadatek trafią do umowy. Klient dostanie link, obejrzy umowę i podpisze jednorazowym kodem. Po podpisaniu dostanie dane do wpłaty zadatku (termin 24 h).</p>
       <div className="flex flex-wrap items-end gap-3">
         <label className="text-[12px] font-semibold text-ink-2">Wartość (zł)
           <input inputMode="numeric" value={total} onChange={(e) => setTotal(e.target.value)} placeholder="—" className="mt-1 block w-28 rounded-field border border-border bg-surface-2 px-3 py-2 text-[14px] text-ink" />

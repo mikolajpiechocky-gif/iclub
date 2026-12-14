@@ -5,7 +5,7 @@ import { isSupabaseConfigured } from "@/lib/supabase/config";
 import type { ProfileRecord, UserRole } from "./types";
 
 const DEMO_USERS: ProfileRecord[] = [
-  { id: "demo-owner", full_name: "Mikołaj (demo)", role: "OWNER" },
+  { id: "demo-owner", full_name: "Karolina (demo)", role: "OWNER" },
   { id: "demo-emp1", full_name: "Marek Wójcik", role: "EMPLOYEE" },
   { id: "demo-emp2", full_name: "Kamil Zieliński", role: "EMPLOYEE" },
 ];

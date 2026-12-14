@@ -1,15 +1,16 @@
-// Pełny wzorzec umowy iClub/NYX Events (wersja pełna: część indywidualna + ogólna w jednym).
+// Pełny wzorzec umowy iClub / Caro-Luk (wersja pełna: część indywidualna + ogólna w jednym).
 // Wypełniany prostym silnikiem typu Mustache: {{pole}}, sekcje {{#blok}}…{{/blok}} (prawda/lista),
 // {{^blok}}…{{/blok}} (gdy pusto). Stopka dowodowa NIE jest tu zawarta — dopisuje ją PDF po podpisaniu.
 
-export const CONTRACT_VERSION = "2026-08-pelna";
+export const CONTRACT_VERSION = "2026-12-pelna";
 
 export const CONTRACT_COMPANY = {
-  legalName: "NYX Events Mikołaj Piechocki",
-  address: "Brzozowa 31, 88-400 Żnin",
-  nip: "5621808563",
+  legalName: "Caro-Luk Karolina Musielska",
+  address: "ul. Ojca Świętego Jana Pawła II 10, 62-241 Żydowo",
+  nip: "7842288028",
   email: "odpalamy@iclubevents.pl",
-  bank: "mBank SA, 49 1140 2004 0000 3902 8533 9478",
+  // Numer konta nowej właścicielki — do uzupełnienia. Pusty = "rachunek wskazany przez Wykonawcę".
+  bank: "",
 };
 
 const escHtml = (s: unknown): string =>
@@ -136,7 +137,7 @@ const BODY = `
   <p class="cl">5.1 Wynagrodzenie za Pakiet: <b>{{cena_pakietu}}</b>. Wyposażenie dodatkowe: <b>{{suma_dodatkow}}</b>. Koszt dojazdu: <b>{{koszt_dojazdu}}</b>. {{#rabat}}Rabat: <b>−{{rabat}}</b>. {{/rabat}}Razem: <b>{{cena_calkowita}}</b>.</p>
   <p class="cl">5.2 Zadatek: <b>{{zadatek}}</b> — na który składa się opłata rezerwacyjna 300 zł od Pakietu, Koszt dojazdu oraz 15% wartości wyposażenia dodatkowego. Płatny po zawarciu Umowy, w terminie <b>{{termin_zadatku}}</b>. Niewpłacenie Zadatku w terminie może skutkować rozwiązaniem Umowy.</p>
   <p class="cl">5.3 Pozostała kwota: <b>{{pozostalo}}</b> — płatna gotówką na Miejscu Wydarzenia w dniu Wydarzenia albo przelewem. Przelew musi zostać zaksięgowany na rachunku Wykonawcy najpóźniej 2 dni przed Wydarzeniem.</p>
-  <p class="cl">5.4 Rachunek Wykonawcy: ${CONTRACT_COMPANY.bank}. BLIK: <b>{{numer_blik}}</b>.</p>
+  <p class="cl">5.4 Rachunek Wykonawcy: ${CONTRACT_COMPANY.bank || "rachunek bankowy wskazany przez Wykonawcę"}.{{#numer_blik}} BLIK: <b>{{numer_blik}}</b>.{{/numer_blik}}</p>
   <p class="cl">5.5 Z chwilą wykonania Umowy Zadatek zalicza się na poczet Wynagrodzenia.</p>
   <p class="cl">5.6 Rezerwacja terminu jest skuteczna z chwilą łącznego spełnienia dwóch warunków: zawarcia Umowy oraz zaksięgowania Zadatku.</p>
   <p class="cl">5.7 Kaucja zwrotna: 1000 zł, płatna gotówką w dniu Wydarzenia przed rozłożeniem Sprzętu. Zasady jej rozliczenia określa § 9.</p>
@@ -193,7 +194,7 @@ const BODY = `
   <p class="cl">12.3 Wykonawca informuje o wyniku rozpatrzenia reklamacji w terminie 14 dni od wyjaśnienia zgłoszonego zdarzenia. Cała procedura nie powinna trwać dłużej niż 30 dni od doręczenia reklamacji.</p>
 
   <h2>§ 13. Ochrona danych osobowych</h2>
-  <p class="cl">13.1 Administratorem danych osobowych jest Mikołaj Piechocki, prowadzący działalność pod firmą NYX Events Mikołaj Piechocki, ${CONTRACT_COMPANY.address}, NIP ${CONTRACT_COMPANY.nip}.</p>
+  <p class="cl">13.1 Administratorem danych osobowych jest Karolina Musielska, prowadząca działalność pod firmą ${CONTRACT_COMPANY.legalName}, ${CONTRACT_COMPANY.address}, NIP ${CONTRACT_COMPANY.nip}.</p>
   <p class="cl">13.2 Dane przetwarzane są w celu zawarcia i wykonania Umowy (art. 6 ust. 1 lit. b RODO), wypełnienia obowiązków prawnych (lit. c) oraz w prawnie uzasadnionym interesie Wykonawcy (lit. f).</p>
   <p class="cl">13.3 W związku z zawarciem Umowy w formie dokumentowej przetwarzane są także: adres e-mail, adres IP oraz identyfikator przeglądarki, z której złożono oświadczenie. Podstawą jest prawnie uzasadniony interes Wykonawcy polegający na możliwości wykazania zawarcia Umowy (art. 6 ust. 1 lit. f RODO).</p>
   <p class="cl">13.4 Dane przechowywane są przez okres niezbędny do wykonania Umowy, a następnie przez czas wymagany przepisami podatkowymi i księgowymi lub konieczny do dochodzenia roszczeń.</p>

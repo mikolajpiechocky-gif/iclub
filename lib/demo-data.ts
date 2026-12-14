@@ -26,7 +26,7 @@ export const STATUS_META: Record<StatusKey, { label: string; fg: string; bg: str
   cancelled:  { label: "Anulowane",       fg: "#9aa0b2", bg: "#22242e" },
 };
 
-export const CURRENT_USER = { name: "Mikołaj", role: "OWNER" as const };
+export const CURRENT_USER = { name: "Karolina", role: "OWNER" as const };
 export const CURRENT_EMPLOYEE = { name: "Marek", initials: "MW" };
 
 export const formatPLN = (v: number) =>
@@ -97,12 +97,12 @@ export const DEMO_CREW = [
 ];
 
 export const DEMO_INQUIRIES: Inquiry[] = [
-  { id: "Z-201", customer: "Julia Nowicka", source: "Instagram", eventDate: "2026-07-18", city: "Poznań", guests: 45, interest: "6×8 Blue + Premium", status: "inprogress", owner: "Mikołaj", lastContact: "2026-07-14" },
-  { id: "Z-202", customer: "Ola Kamińska", source: "OLX", eventDate: "2026-07-18", city: "Grunwald", guests: 25, interest: "5,4×5,4 Yellow", status: "planned", owner: "Mikołaj", lastContact: "2026-07-15" },
-  { id: "Z-203", customer: "Firma Volt sp. z o.o.", source: "Formularz strony", eventDate: "2026-07-19", city: "Swarzędz", guests: 80, interest: "6×8 Green + nagłośnienie", status: "pending", owner: "Mikołaj", lastContact: "2026-07-12" },
-  { id: "Z-204", customer: "Tomasz Zając", source: "Polecenie", eventDate: "2026-07-25", city: "Kórnik", guests: 60, interest: "6×8 Blue + VIP", status: "planned", owner: "Mikołaj", lastContact: "2026-07-16" },
-  { id: "Z-205", customer: "Karolina Wrona", source: "Facebook Marketplace", eventDate: "2026-08-02", city: "Luboń", guests: 30, interest: "Stoły + krzesła", status: "pending", owner: "Mikołaj", lastContact: "2026-07-11" },
-  { id: "Z-206", customer: "Paweł Górski", source: "Telefon", eventDate: "2026-08-09", city: "Mosina", guests: 40, interest: "6×8 Blue", status: "cancelled", owner: "Mikołaj", lastContact: "2026-07-08" },
+  { id: "Z-201", customer: "Julia Nowicka", source: "Instagram", eventDate: "2026-07-18", city: "Poznań", guests: 45, interest: "6×8 Blue + Premium", status: "inprogress", owner: "Karolina", lastContact: "2026-07-14" },
+  { id: "Z-202", customer: "Ola Kamińska", source: "OLX", eventDate: "2026-07-18", city: "Grunwald", guests: 25, interest: "5,4×5,4 Yellow", status: "planned", owner: "Karolina", lastContact: "2026-07-15" },
+  { id: "Z-203", customer: "Firma Volt sp. z o.o.", source: "Formularz strony", eventDate: "2026-07-19", city: "Swarzędz", guests: 80, interest: "6×8 Green + nagłośnienie", status: "pending", owner: "Karolina", lastContact: "2026-07-12" },
+  { id: "Z-204", customer: "Tomasz Zając", source: "Polecenie", eventDate: "2026-07-25", city: "Kórnik", guests: 60, interest: "6×8 Blue + VIP", status: "planned", owner: "Karolina", lastContact: "2026-07-16" },
+  { id: "Z-205", customer: "Karolina Wrona", source: "Facebook Marketplace", eventDate: "2026-08-02", city: "Luboń", guests: 30, interest: "Stoły + krzesła", status: "pending", owner: "Karolina", lastContact: "2026-07-11" },
+  { id: "Z-206", customer: "Paweł Górski", source: "Telefon", eventDate: "2026-08-09", city: "Mosina", guests: 40, interest: "6×8 Blue", status: "cancelled", owner: "Karolina", lastContact: "2026-07-08" },
 ];
 
 export const DEMO_TENTS: Tent[] = [

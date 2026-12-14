@@ -4,7 +4,8 @@ import { randomInt, randomBytes, scryptSync, timingSafeEqual, createHash } from 
 import { renderContract } from "./esign-contract-template";
 
 // Decyzje biznesowe (§08): godzina montażu z pakietu, BLIK, termin zadatku.
-export const ICLUB_BLIK = "571 029 526";
+// Numer BLIK do wpłat — na razie brak (null = BLIK nie pojawia się w umowie ani w mailu).
+export const ICLUB_BLIK: string | null = null;
 export const DEPOSIT_DUE_DEFAULT = "24 godziny od zawarcia umowy";
 const DELIVERY_HOUR_BY_PACKAGE: Record<string, string> = { standard: "17:00", premium: "16:00", vip: "15:00" };
 // Godzina montażu wg pakietu (Standard 17:00 / Premium 16:00 / VIP 15:00). null gdy nieznany.

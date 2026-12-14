@@ -11,6 +11,7 @@ import { getJob } from "@/lib/data/jobs";
 import { getCustomer } from "@/lib/data/customers";
 import { listReservationAddons } from "@/lib/data/resources";
 import { settlementBreakdown } from "@/lib/domain/billing";
+import { CONTRACT_COMPANY } from "@/lib/domain/esign-contract-template";
 import { suggestedDeposit } from "@/lib/domain/order-pricing";
 import { expandPackageContents } from "@/lib/domain/package-contents";
 import { materializeReservationFromContract, resolveInquiryComposition, effectiveConfig } from "@/lib/data/reservation-from-contract";
@@ -419,7 +420,7 @@ export async function signEsignContract(
             <tr><td style="padding:12px 16px;font:400 14px/1.5 Arial,sans-serif;color:#33353d">
               <div>Zadatek do zapłaty: <b style="color:#14151b">${c.amount_deposit != null ? c.amount_deposit + " zł" : "—"}</b>${c.deposit_due ? ` (termin: ${c.deposit_due})` : ""}</div>
               ${remaining != null ? `<div>Pozostało po imprezie: <b style="color:#14151b">${remaining} zł</b></div>` : ""}
-              <div style="margin-top:6px">BLIK: <b style="color:#14151b">${ICLUB_BLIK}</b> · Przelew: <b style="color:#14151b">mBank 49 1140 2004 0000 3902 8533 9478</b></div>
+              <div style="margin-top:6px">${[ICLUB_BLIK ? `BLIK: <b style="color:#14151b">${ICLUB_BLIK}</b>` : "", CONTRACT_COMPANY.bank ? `Przelew: <b style="color:#14151b">${CONTRACT_COMPANY.bank}</b>` : "Numer konta do przelewu prześlemy osobno."].filter(Boolean).join(" · ")}</div>
             </td></tr></table>`,
         cta: { label: "Podgląd zawartej umowy", url: link },
         footerNote: "Zespół iClub",

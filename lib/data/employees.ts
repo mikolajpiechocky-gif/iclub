@@ -5,7 +5,7 @@ import type { EmployeeWithRate, EmployeeRate, ProfileRecord, IclubSettlementMode
 import { DEMO_PROFILE } from "./profiles";
 
 const DEMO_EMPLOYEES: EmployeeWithRate[] = [
-  { ...DEMO_PROFILE, full_name: "Mikołaj", role: "OWNER", rate: null },
+  { ...DEMO_PROFILE, full_name: "Karolina", role: "OWNER", rate: null },
   {
     id: "demo-emp1", full_name: "Marek W.", role: "EMPLOYEE",
     rate: { profile_id: "demo-emp1", rate_model: "FLAT_PLUS_BONUS", hourly_rate: null, iclub_flat: 250, far_bonus: 100, gastro_bonus: 80, review_bonus: 30, reel_bonus: 30, upsell_percent: 15, notes: null, iclub_settlement_mode: "THRESHOLD", iclub_threshold: 4, iclub_free_hours: 8, iclub_free_hourly: 32.4 },

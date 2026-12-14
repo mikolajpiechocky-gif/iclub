@@ -6,7 +6,7 @@ import type { ProfileRecord } from "./types";
 
 export const DEMO_PROFILE: ProfileRecord = {
   id: "demo-owner",
-  full_name: "Mikołaj (demo)",
+  full_name: "Karolina (demo)",
   role: "OWNER",
 };
 
