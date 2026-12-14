@@ -8,7 +8,6 @@ Ta wersja Next.js może zawierać zmiany niezgodne ze starszymi wersjami. Przed 
 
 ## Charakter projektu
 
-- iClub Management jest niezależnym projektem. Nie wolno odczytywać, modyfikować ani wykorzystywać projektu Taurus.
 - Projekt będzie rozwijany iteracyjnie; nie znamy jeszcze finalnego wyglądu ani wszystkich procesów.
 - Nowe potrzeby będą odkrywane podczas testów. Niepewne założenia nie są ostatecznymi wymaganiami.
 - Nie wolno rozbudowywać systemu na zapas.

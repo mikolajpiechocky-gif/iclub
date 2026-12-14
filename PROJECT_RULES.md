@@ -8,4 +8,4 @@
 - Sekrety należy przechowywać w zmiennych środowiskowych, nigdy bezpośrednio w kodzie.
 - Po implementacji należy uruchomić lint i build oraz naprawić błędy przed zakończeniem.
 - Raport końcowy powinien być napisany prostym językiem i jasno wskazywać, czy użytkownik musi coś zrobić ręcznie.
-- Wszystkie działania muszą pozostać w tym repozytorium; projekt Taurus jest poza zakresem.
+- Wszystkie działania muszą pozostać w tym repozytorium.

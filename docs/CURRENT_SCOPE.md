@@ -58,7 +58,7 @@ Te funkcje przesunięto, ponieważ wymagają stabilnego modelu procesu, synchron
 
 ## Dalszy rozwój
 
-Zaawansowany offline dla zdjęć, podpisów i szkód; wersjonowanie dokumentów i podpis palcem; raporty rentowności; SMS, e-mail i push; Google Calendar; import Excela; eksport do InFakt; mapy i trasy; przekazywanie czasu pracy do Taurusa bez bezpośredniego łączenia projektów.
+Zaawansowany offline dla zdjęć, podpisów i szkód; wersjonowanie dokumentów i podpis palcem; raporty rentowności; SMS, e-mail i push; Google Calendar; import Excela; eksport do InFakt; mapy i trasy.
 
 ## Kwestie do uzupełnienia
 

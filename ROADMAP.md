@@ -35,5 +35,4 @@ Kolejność jest propozycją i może zmieniać się po decyzjach biznesowych ora
 20. Raporty, rentowność i dokumenty.
 21. Google Calendar, import Excela, InFakt, mapy i trasy.
 22. SMS, e-mail i push.
-23. Bezpieczna integracja czasu pracy z Taurusem jako osobny projekt integracyjny.
 24. Testy terenowe i kolejne iteracje na podstawie realnego użycia.

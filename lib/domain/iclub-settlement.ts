@@ -45,7 +45,7 @@ export interface RealizationSettlement {
 
 const round2 = (n: number) => Math.round(n * 100) / 100;
 
-// §19.1 Czas wolny wyrażony w dniach (8 h = 1 dzień roboczy w Taurusie).
+// §19.1 Czas wolny wyrażony w dniach (8 h = 1 dzień roboczy).
 export function freeTimeLabel(freeHours: number): string {
   const days = freeHours / 8;
   if (Number.isInteger(days) && days >= 1) return days === 1 ? "1 dzień wolny" : `${days} dni wolne`;

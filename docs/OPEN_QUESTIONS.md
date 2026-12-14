@@ -43,7 +43,6 @@ Kierunek i propozycja MVP są opisane. Poniższe odpowiedzi są potrzebne przed 
 - Jak obsługiwać i ograniczać miejsce na zdjęcia offline?
 - Jaki hosting będzie użyty docelowo?
 - Jakie dane zostaną zaimportowane z Excela?
-- Jaki ma być kontrakt przyszłego przekazywania czasu pracy do Taurusa, bez dostępu do jego projektu?
 - Jakie są priorytety Google Calendar, InFakt, map, SMS, e-mail i push?
 
 ## Dług techniczny do domknięcia

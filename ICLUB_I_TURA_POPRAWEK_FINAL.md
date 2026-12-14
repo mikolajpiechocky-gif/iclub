@@ -1107,7 +1107,7 @@ Nie koduj danych Bartka na stałe. Zbuduj edytowalne reguły, a następnie ustaw
 Każda z pierwszych czterech zakończonych realizacji iClub:
 
 ```text
-1 realizacja = 8 godzin czasu wolnego w Taurus
+1 realizacja = 8 godzin czasu wolnego
 ```
 
 Wartość rozliczeniowa:

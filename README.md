@@ -1,6 +1,6 @@
 # iClub Management
 
-iClub Management to niezależna aplikacja do zarządzania firmą wynajmującą dmuchane namioty imprezowe oraz sprzęt eventowy. Projekt nie jest połączony z Taurusem.
+iClub Management to niezależna aplikacja do zarządzania firmą wynajmującą dmuchane namioty imprezowe oraz sprzęt eventowy.
 
 Docelowo będzie to responsywna PWA dostępna przez przeglądarkę na komputerach oraz urządzeniach z Androidem i iOS. Kluczowe działania terenowe mają działać również przy słabym zasięgu i offline.
 
